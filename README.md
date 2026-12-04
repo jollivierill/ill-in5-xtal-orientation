@@ -47,6 +47,8 @@ The [user manual](docs/user_manual.md) ([PDF](docs/user_manual.pdf)) explains
 the figure, the orientation procedure step by step, all options and common
 errors.
 
+Changes between versions are listed in the [changelog](CHANGELOG.md).
+
 ## Tests
 
 ```bash
