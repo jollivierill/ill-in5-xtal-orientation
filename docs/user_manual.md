@@ -97,7 +97,7 @@ interactive figure. How the window appears depends on where you run it:
 
 | Where | What to do |
 |---|---|
-| Mantid Workbench | Run the script from the editor. The figure opens as a plot window. If it is only listed in the *Plots* pane, click its eye icon to show it. |
+| Mantid Workbench | Run the script from the editor. The figure opens as a plot window. If it is only listed in the *Plots* pane, click its eye icon to show it (section 3.1). |
 | Jupyter | Start the notebook with `%matplotlib widget` (needs the `ipympl` package). With the default inline backend the figure is a still picture and the sliders do nothing. |
 | Plain Python script | Add `show=True` to the call, or call `ew.show()` (or `matplotlib.pyplot.show()`) at the end. |
 
@@ -113,6 +113,29 @@ the `tests/` folder of the repository:
 | `tests/test_ewald_inside_mtd.py` | the Mantid Workbench editor; also sets the $\psi$ slider to $-180°$ … $180°$ (`rotationAngleMin`, `rotationAngleMax`) |
 
 Copy one and change the crystal, wavelength and scattering plane.
+
+## 3.1 In Mantid Workbench
+
+The screenshots below show a session in Mantid Workbench, with the
+monoclinic example. They were taken with the first version of the tool: the
+script in the editor uses the old import lines (section 10) and the printed
+list has a different layout, but the steps are the same.
+
+Run the script from the editor (green arrow). The list of Bragg reflections
+is printed in the *Messages* pane. The figure is listed in the *Plots* pane:
+if its window does not open, click the eye icon of the figure.
+
+![Mantid Workbench after running the script: the figure in the *Plots* pane (red arrow: eye icon that shows it), the script in the *Editor*, the list of Bragg reflections in *Messages*.](<../tests/Figures/Screenshot 2025-12-25 at 16.55.15.png>)
+
+The figure opens in its own window, with the matplotlib toolbar (zoom, pan,
+save, ...) at the top:
+
+![The figure window at start ($\psi = 0$, $\Omega = 0$), next to the *Messages* pane.](<../tests/Figures/Screenshot 2025-12-25 at 14.00.59.png>)
+
+Moving $\psi$ onto a Bragg observed on the instrument and typing its measured
+$\Omega$ in *Set $\Omega$* gives $\Omega_0$ (section 5.4):
+
+![The $(0, 2, 0)$ Bragg on the elastic circle at $\psi = 137.52°$; the measured $\Omega = 85.7°$ gives $\Omega_0 = 223.22°$.](<../tests/Figures/Screenshot 2025-12-25 at 13.53.32.png>)
 
 # 4. Describing the crystal
 
@@ -309,7 +332,7 @@ rb = ReciprocalBraggs(Lambda=6.5, spacegroup="P -3 m 1",
 rb.plot()
 ```
 
-![Reciprocal plane $(h, k, 0)$ of a trigonal crystal, with its hexagonal zones.](figures/reciprocal_plane_hexagonal.png){ width=60% }
+![Reciprocal plane $(h, k, 0)$ of a trigonal crystal, with its hexagonal zones.](figures/reciprocal_plane_hexagonal.png)
 
 # 7. Space groups and extinctions
 
