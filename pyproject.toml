@@ -1,13 +1,14 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "ewald"
 version = "1.0.0"
 description = "Interactive Ewald construction for single-crystal orientation on time-of-flight spectrometers (IN5, PANTHER)"
-readme = "docs/ewald_doc.md"
-license = {text = "MIT"}
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.9"
 dependencies = ["numpy>=1.20", "scipy>=1.6", "matplotlib>=3.5"]
 
