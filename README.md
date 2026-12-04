@@ -1,5 +1,7 @@
 # ewald — single-crystal orientation on time-of-flight spectrometers
 
+[![tests](https://github.com/jollivierill/ill-in5-xtal-orientation/actions/workflows/tests.yml/badge.svg)](https://github.com/jollivierill/ill-in5-xtal-orientation/actions/workflows/tests.yml)
+
 An interactive Ewald construction in the scattering plane of a crystal, for
 direct-geometry time-of-flight spectrometers (IN5, PANTHER).
 

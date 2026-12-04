@@ -1,0 +1,62 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  without-mantid:
+    name: Python ${{ matrix.python-version }} (no Mantid)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install
+        run: python -m pip install -e . pytest
+      - name: Run tests (Mantid tests are skipped)
+        run: python -m pytest -rs
+
+  with-mantid:
+    name: Python 3.12 with Mantid
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-name: ewald-mantid
+          create-args: >-
+            python=3.12
+            mantid
+            pytest
+          condarc: |
+            channels:
+              - mantid
+              - conda-forge
+          cache-environment: true
+      - name: Install
+        run: python -m pip install -e . --no-deps
+      - name: Check that Mantid is used
+        run: python -c "import ewald, mantid; assert ewald.mantid_available(); print('Mantid', mantid.__version__)"
+      - name: Run tests
+        run: python -m pytest -rs
