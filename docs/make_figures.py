@@ -1,4 +1,4 @@
-"""Regenerate the figures of the user manual (docs/figures/).
+r"""Regenerate the figures of the user manual (docs/figures/).
 
     python docs/make_figures.py
 
@@ -6,7 +6,8 @@ Then rebuild the PDF from the docs/ folder:
 
     pandoc user_manual.md -o user_manual.pdf --pdf-engine=xelatex --resource-path=. \
         -V geometry:margin=2.2cm -V mainfont="Noto Serif" -V sansfont="Noto Sans" \
-        -V monofont="Noto Sans Mono" -V fontsize=10pt -V colorlinks=true --toc --toc-depth=2
+        -V monofont="Noto Sans Mono" -V fontsize=10pt -V colorlinks=true \
+        -V header-includes='\setkeys{Gin}{width=0.8\linewidth}' --toc --toc-depth=2
 """
 
 import pathlib
