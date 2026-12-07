@@ -9,6 +9,9 @@ All notable changes to `ewald` are listed here. The format follows
 ### Added
 
 - This changelog.
+- The `help()` texts of `ewald`, `ewald.Ewald` and the old `libs.ewald`
+  location point to the documentation site
+  <https://jollivierill.github.io/ill-in5-libs-docs/>.
 
 ## [1.0.0] - 2026-12-04
 

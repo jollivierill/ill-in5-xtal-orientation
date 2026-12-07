@@ -1,6 +1,8 @@
 """ewald -- single-crystal orientation in the scattering plane of a
 direct-geometry time-of-flight spectrometer (IN5, PANTHER).
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 Quick start::
 
     from ewald import Ewald

@@ -1,6 +1,8 @@
 """Interactive Ewald construction for single-crystal orientation on a
 direct-geometry time-of-flight spectrometer (IN5, PANTHER).
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 The reciprocal plane of the crystal is drawn once.  The instrument footprint
 (elastic Ewald circle, kf circle, accessible region between the largest and
 smallest kf, ki/kf arrows) is moved with the sliders:
@@ -146,6 +148,8 @@ class _Blitter:
 
 class Ewald:
     """Interactive Ewald construction in the scattering plane of a crystal.
+
+    Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
 
     Parameters
     ----------
