@@ -59,3 +59,7 @@ pytest
 ## License
 
 [MIT](LICENSE)
+
+---
+
+<sub>This version was written with the help of Claude Opus 5.5 (Anthropic), an AI assistant.</sub>
