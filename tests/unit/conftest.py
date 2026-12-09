@@ -1,3 +1,7 @@
+"""Shared pytest set-up: Agg backend and ``src`` on the path.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import pathlib
 import sys
 

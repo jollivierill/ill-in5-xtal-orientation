@@ -1,4 +1,7 @@
-"""Make the ``ewald`` package importable from the old ``src.libs`` location."""
+"""Make the ``ewald`` package importable from the old ``src.libs`` location.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import pathlib
 import sys
 

@@ -1,4 +1,7 @@
+"""Ewald construction before the ``ewald`` package, kept for reference: use ``import ewald``.
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import numpy as np
 
 from matplotlib.pyplot import subplots

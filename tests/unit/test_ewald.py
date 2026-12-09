@@ -1,3 +1,7 @@
+"""Unit tests of :mod:`ewald.ewald` (the interactive figure).
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import gc
 import io
 import pathlib

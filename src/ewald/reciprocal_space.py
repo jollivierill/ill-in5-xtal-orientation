@@ -1,5 +1,7 @@
 """Bragg reflections of a crystal in a scattering plane.
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 :class:`ReciprocalBraggs` finds the allowed reflections lying in the plane
 ``(U, V)``, draws them (with the in-plane Brillouin zones from a Voronoi
 construction) and lists their scattering angles for a given wavelength.

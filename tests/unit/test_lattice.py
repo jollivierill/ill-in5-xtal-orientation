@@ -1,3 +1,7 @@
+"""Unit tests of :mod:`ewald.lattice`.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import itertools
 
 import numpy as np

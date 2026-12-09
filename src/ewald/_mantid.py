@@ -1,5 +1,7 @@
 """Lazy, optional access to ``mantid.geometry``.
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 Mantid is heavy and not always installed (or not on ``sys.path``).  The rest
 of the library never imports it directly: it calls :func:`load_mantid_geometry`
 which imports it once, on first use, and caches the result.

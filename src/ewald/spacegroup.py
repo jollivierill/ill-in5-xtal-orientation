@@ -1,5 +1,7 @@
 """Space groups and reflection (extinction) conditions.
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 With Mantid available, the symbol is validated against Mantid's space-group
 factory and reflections are filtered with ``SpaceGroup.isAllowedReflection``
 (the same rules as Mantid's ``ReflectionGenerator`` default filter).

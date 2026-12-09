@@ -1,3 +1,7 @@
+"""Unit tests of :mod:`ewald.reciprocal_space`.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import warnings
 
 import numpy as np

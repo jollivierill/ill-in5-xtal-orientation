@@ -1,6 +1,8 @@
 """
 Docstring for libs.reciprocal_space
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 Call and plot the reciprocal space with given lattice parameters.
 Shuold be called by and before `Ewald`.
 

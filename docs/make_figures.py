@@ -1,5 +1,7 @@
 r"""Regenerate the figures of the user manual (docs/figures/).
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
     python docs/make_figures.py
 
 Then rebuild the PDF from the docs/ folder:

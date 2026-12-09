@@ -1,5 +1,7 @@
 """Crystal lattice, reciprocal lattice and scattering-plane geometry.
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+
 Conventions
 -----------
 * Reciprocal vectors include the 2 pi factor: ``|Q| = 2 pi / d``.

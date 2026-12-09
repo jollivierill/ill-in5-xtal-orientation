@@ -1,3 +1,7 @@
+"""Example: ``Ewald`` in a plain Python script (``plt.show()`` opens the window).
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import numpy as np
 from ewald import Ewald, reciprocalBraggs
 import matplotlib.pyplot as plt

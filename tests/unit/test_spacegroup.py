@@ -1,3 +1,7 @@
+"""Unit tests of :mod:`ewald.spacegroup`.
+
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import numpy as np
 import pytest
 

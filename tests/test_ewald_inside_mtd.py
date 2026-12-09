@@ -1,4 +1,7 @@
+"""Example: ``Ewald`` in the Mantid Workbench editor, psi from -180 to 180 deg.
 
+Documentation: https://jollivierill.github.io/ill-in5-libs-docs/
+"""
 import numpy as np
 from ewald import Ewald, reciprocalBraggs
 import matplotlib.pyplot as plt
