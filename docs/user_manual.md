@@ -465,3 +465,7 @@ The calls `Ewald(...)` and `reciprocalBraggs(...).twoTheta(...)` take the
 same arguments as before. The old modules `src.libs.ewald` and
 `src.libs.reciprocal_space` still work and lead to the new package. The code
 of the first version is kept in the `legacy/` folder of the repository.
+
+---
+
+<sub>This version was written with the help of Claude Opus 5.5 (Anthropic), an AI assistant.</sub>
